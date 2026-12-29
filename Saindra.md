@@ -12,7 +12,7 @@ There was no organised community and no structure for one when I came in. Discor
 - Handled 6 to 12 trust and safety incidents a week, resolving about 99% of them myself, and traced 6 to 12 user issues a week on block explorers
 - Appointed the most active members as moderators instead of recruiting from outside
 - Co-managed the project's X account with the founder, and ran a meme creation challenge there that pulled more than 20 of the then-53 Discord members into posting
-- - Grew the project's X account by 332 new followers over the two months
+- Grew the project's X account by 332 new followers over the two months
 - Organised and hosted the project's first AMA and first X Space, and hosted the "Beyond the Token" X Space on music and AI
 - Led community communication through a scammer-driven rug-pull panic
 
